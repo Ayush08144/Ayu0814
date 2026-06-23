@@ -1,0 +1,6 @@
+{
+  "name": "Green Leaf Pharmacy",
+  "description": "Information and services for Green Leaf Pharmacy in Bengaluru, Karnataka. Offering medicines, healthcare products, and consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
